@@ -1,0 +1,17 @@
+{
+  "name": "Weather Dashboard Pro",
+  "short_name": "WeatherPro",
+  "description": "A professional weather dashboard with forecasts, radar maps, air quality, offline access, and smart alerts.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09111d",
+  "theme_color": "#102542",
+  "icons": [
+    {
+      "src": "/weather-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
